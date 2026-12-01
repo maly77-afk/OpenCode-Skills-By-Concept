@@ -25,8 +25,8 @@
 ## التثبيت
 
 ```powershell
-git clone https://github.com/<your-account>/ecc-curated.git
-cd ecc-curated
+git clone https://github.com/maly77-afk/OpenCode-Skills-By-Concept.git
+cd OpenCode-Skills-By-Concept
 powershell -ExecutionPolicy Bypass -File .\install.ps1 -DryRun   # معاينة فقط
 powershell -ExecutionPolicy Bypass -File .\install.ps1           # تثبيت فعلي
 ```
